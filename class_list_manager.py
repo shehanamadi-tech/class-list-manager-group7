@@ -16,7 +16,6 @@ def main():
  print("Search result:", search_name(names, "Lama"))
 main()
 
-
 # Written by: Lena Alsuhaili
 def sort_names(names):
     sorted_list = sorted(names)
