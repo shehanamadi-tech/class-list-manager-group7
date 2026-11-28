@@ -15,3 +15,12 @@ def main():
  # print("Number of names:", count_names(names))
  print("Search result:", search_name(names, "Lama"))
 main()
+
+
+# Written by: Lena Alsuhaili
+
+def sort_names(names):
+    sorted_list = sorted(names)
+    return sorted_list
+
+print("Sorted names:", sort_names(names))
