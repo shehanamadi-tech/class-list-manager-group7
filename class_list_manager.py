@@ -13,7 +13,13 @@ def search_name(names, name):
 def sort_names(names):
     sorted_list = sorted(names)
     return sorted_list
- 
+
+# Written by: Rose Alsubaie 
+def count_names(names):
+    count = 0
+    for name in names:
+        count = count + 1
+    return count
 def main():
  print("Welcome to the Class List Manager!")
  print("Class list:", names)
@@ -21,5 +27,6 @@ def main():
  # print("Number of names:", count_names(names))
  print("Search result:", search_name(names, "Lama"))
  print("Sorted names:", sort_names(names))
+ print("Number of names:", count_names(names))
 main()
 
