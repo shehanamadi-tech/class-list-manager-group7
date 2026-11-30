@@ -20,6 +20,7 @@ def count_names(names):
     for name in names:
         count = count + 1
     return count
+ 
  # Written by: Manar Alharbi
 def to_upper(names):
     new_names = []
