@@ -27,6 +27,14 @@ def to_upper(names):
     for name in names:
         new_names.append(name.upper())
     return new_names
+
+# Written by: Sarah Alosaimi
+def names_starting_with(names, letter):
+    result = []
+    for name in names:
+        if name.startswith(letter):
+            result.append(name)
+    return result
 def main():
  print("Welcome to the Class List Manager!")
  print("Class list:", names)
@@ -36,5 +44,6 @@ def main():
  print("Sorted names:", sort_names(names))
  print("Number of names:", count_names(names))
  print("Names in uppercase:", to_upper(names))
+ print("Names starting with L:", names_starting_with(names, "L"))
 main()
 
