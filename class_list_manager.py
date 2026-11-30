@@ -20,6 +20,12 @@ def count_names(names):
     for name in names:
         count = count + 1
     return count
+ # Written by: Manar Alharbi
+def to_upper(names):
+    new_names = []
+    for name in names:
+        new_names.append(name.upper())
+    return new_names
 def main():
  print("Welcome to the Class List Manager!")
  print("Class list:", names)
@@ -28,5 +34,6 @@ def main():
  print("Search result:", search_name(names, "Lama"))
  print("Sorted names:", sort_names(names))
  print("Number of names:", count_names(names))
+ print("Names in uppercase:", to_upper(names))
 main()
 
